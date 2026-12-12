@@ -11,6 +11,7 @@ I'm interested in backend development, API testing, evidence-based AI evaluation
 ## 🚀 Featured Projects
 
 ### 1. Secure Agentic Payment Simulator
+
 A Python-based payment simulation backend with transaction validation, merchant authorization, spending limits, and human approval workflows.
 
 **Technologies:** Python, FastAPI, SQLite, pytest, Postman, Newman.
@@ -18,6 +19,7 @@ A Python-based payment simulation backend with transaction validation, merchant 
 [View GitHub Repository](https://github.com/abduaali132012-hash/secure-agentic-payment-simulator)
 
 ### 2. ResumePilot AI
+
 An AI-powered resume and career assistance application that analyzes resumes, compares job descriptions, identifies skill gaps, and supports career preparation.
 
 **Technologies:** Python, Streamlit, Google Gemini, Pandas.
@@ -25,6 +27,7 @@ An AI-powered resume and career assistance application that analyzes resumes, co
 [Live Application](https://resumepilot-ai-vngmvb9m6rdgszr7bthtbk8.streamlit.app/) | [GitHub Repository](https://github.com/abduaali132012-hash/ResumePilot-AI)
 
 ### 3. ResumePilot Evidence-Based Evaluator
+
 An evidence-grounded candidate evaluation workflow that connects job requirements with supporting resume evidence and provides structured evaluation outcomes.
 
 [View Published Agensi Skill](https://www.agensi.io/skills/resumepilot-evidence-based-evaluator)
