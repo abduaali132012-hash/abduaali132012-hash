@@ -1,6 +1,6 @@
 # Hi, I'm Abdu Ali Adem 👋
 
-![Profile Banner](images/profile-banner.png)
+![Abdu Ali Adem - GitHub Profile Banner](profile-banner.png)
 
 ### Python Developer | AI Evaluator | AI Data Contributor
 
